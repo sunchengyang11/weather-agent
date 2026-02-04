@@ -134,7 +134,7 @@ const fetchWeather = createStep({
 });
 
 const planActivities = createStep({
-  id: 'plan-activities',
+  id: 'plan-activities-edit',
   description: 'Suggests activities based on weather conditions',
   inputSchema: forecastSchema,
   outputSchema: z.object({
